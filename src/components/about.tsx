@@ -36,7 +36,7 @@ export default function About() {
           {/* Story */}
           <div className="lg:col-span-3 space-y-4">
             <p className="text-muted-foreground leading-relaxed">
-              I'm a full-stack engineer with <strong className="text-foreground">5+ years of freelance and agency experience</strong> building and shipping production web platforms, SaaS products, and AI-powered systems. I specialize in React frontends and Spring Boot, NestJS, and FastAPI backends, with hands-on experience integrating LLMs, building secure authentication, and designing multi-tenant architecture.
+              I'm a full-stack engineer <strong className="text-foreground">building web platforms since 2019</strong> — freelance projects for international clients, an agency role leading frontend on an AI sales platform (fuelAI), and my own SaaS, AutoPings. I specialize in React frontends and Spring Boot, NestJS, and FastAPI backends, with hands-on experience integrating LLMs, building secure authentication, and designing multi-tenant architecture.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               At <strong className="text-foreground">AaladinAI</strong>, a software development agency delivering contracted projects for international clients like <strong className="text-foreground">ScaleBuild AI (USA)</strong>, I served as Full-Stack Developer & Project Lead. I built the frontend for <strong className="text-foreground">fuelAI</strong> (an AI CRM platform serving 600+ users with 24 screens and a node-based workflow editor using React Flow), shipped NestJS backend endpoints and Python AI integrations, and implemented JWT authentication, role-based access control, and 2FA backup codes while coordinating sprints and delivery.
@@ -48,7 +48,7 @@ export default function About() {
               Right now, I'm building <strong className="text-foreground">AutoPings</strong> — an independent multi-tenant messaging SaaS platform that unifies business communication across Email, WhatsApp, and Discord through a single REST API. Built with Java 21, Spring Boot, and PostgreSQL, it features circuit breakers, rate limiting, encrypted credentials, hashed API keys, and 68+ unit and integration tests with a Docker Compose dev setup.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Over 5+ years of freelance engineering (Dec 2019 – Present), I've developed full-stack web platforms, mobile applications, and native tools using Java, Python, and React for clients across North America and Europe. I'm pursuing my B.Sc in Software Engineering at Daffodil International University and actively seeking <strong className="text-foreground">remote full-stack roles</strong>.
+              Since <strong className="text-foreground">Dec 2019</strong>, I've developed full-stack web platforms, mobile applications, and native tools using Java, Python, and React for clients across North America and Europe. I'm pursuing my B.Sc in Software Engineering at Daffodil International University and actively seeking <strong className="text-foreground">remote full-stack roles</strong>.
             </p>
 
             {/* CTA buttons */}
@@ -88,8 +88,8 @@ export default function About() {
             {/* Quick stats */}
             <div className="mt-8 grid grid-cols-2 gap-4">
               <div className="rounded-lg border border-border p-4 text-center">
-                <div className="text-2xl font-bold text-foreground">5+</div>
-                <div className="text-xs text-muted-foreground mt-1">Years Experience</div>
+                <div className="text-2xl font-bold text-foreground">Since 2019</div>
+                <div className="text-xs text-muted-foreground mt-1">Experience</div>
               </div>
               <div className="rounded-lg border border-border p-4 text-center">
                 <div className="text-2xl font-bold text-foreground">8+</div>

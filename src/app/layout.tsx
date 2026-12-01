@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: "%s | AB.Kayes",
   },
   description:
-    "Full-Stack Engineer with 5+ years of freelance and agency experience building and shipping production web platforms, SaaS products, and AI-powered systems. Specializing in React, Next.js, Spring Boot, NestJS, and FastAPI. Seeking remote full-stack roles.",
+    "Full-Stack Engineer building web platforms since 2019 — freelance projects for international clients, agency role leading frontend on fuelAI, and founder of AutoPings SaaS. Specializing in React, Next.js, Spring Boot, NestJS, and FastAPI. Seeking remote full-stack roles.",
   keywords: [
     "Full-Stack Developer",
     "Full-Stack Engineer",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     siteName: "AB.Kayes — Full-Stack Developer",
     title: "AB.Kayes — Full-Stack Developer & SaaS Builder",
     description:
-      "Full-Stack Engineer with 5+ years of freelance and agency experience building production web platforms, SaaS products, and AI integrations.",
+      "Full-Stack Engineer building web platforms since 2019 — freelance projects, agency role on fuelAI, and founder of AutoPings SaaS.",
     images: [
       {
         url: "/img/portfolio.png",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AB.Kayes — Full-Stack Developer & SaaS Builder",
     description:
-      "Full-Stack Engineer with 5+ years of freelance and agency experience building production web platforms, SaaS products, and AI integrations.",
+      "Full-Stack Engineer building web platforms since 2019 — freelance projects, agency role on fuelAI, and founder of AutoPings SaaS.",
     images: ["/img/portfolio.png"],
   },
   robots: {

@@ -9,7 +9,7 @@ export default function Footer() {
           <div className="w-full md:w-2/5 max-w-md">
             <h2 className="text-xl font-bold mb-2">AB.KAYES</h2>
             <p className="text-sm text-background/70 leading-relaxed">
-              Full-Stack Engineer with 5+ years of freelance and agency experience building production web platforms, SaaS products, and AI integrations. Seeking remote full-stack roles.
+              Full-Stack Engineer building web platforms since 2019 — freelance projects, agency role on fuelAI, and founder of AutoPings SaaS. Seeking remote full-stack roles.
             </p>
           </div>
 
